@@ -1,0 +1,8 @@
+{
+  "timestamp": "2025-09-22T10:09:31.355041",
+  "device_ip": "192.168.0.104",
+  "open_ports": [],
+  "services_discovered": [],
+  "mac_address": null,
+  "scan_range": "1-1000"
+}

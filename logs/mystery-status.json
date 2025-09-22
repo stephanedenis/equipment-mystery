@@ -1,0 +1,15 @@
+{
+  "start_time": "2025-09-22T10:09:31.420690",
+  "ping_count": 1,
+  "ping_success": 1,
+  "port_scans": 1,
+  "services_detected": [],
+  "last_response": "2025-09-22T10:09:31.456476",
+  "status_changes": [
+    {
+      "timestamp": "2025-09-22T10:09:31.456671",
+      "status": "online",
+      "change": "initial_detection"
+    }
+  ]
+}
